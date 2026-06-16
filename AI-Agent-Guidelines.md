@@ -1,15 +1,5 @@
 # AI Agent Guidelines
 
-
-
-
-
-
-
-
-
-
-
 AI 코딩 에이전트 지침 파일 묶음을 버전별 zip 파일로 관리합니다.
 
 ## Latest
