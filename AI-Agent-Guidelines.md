@@ -5,8 +5,7 @@ AI 코딩 에이전트 지침 파일 묶음을 버전별 zip 파일로 관리합
 ## Latest
 
 - [ai-agent-guidelines-v2026.07.02.zip](ai-agent-guidelines-v2026.07.02.zip)
-- SHA-256: `38a9acf502844f61cef4cd4ca59ca83f09bcebd76a56036d8925289ab5099b2c`
-- Updated: 2026-07-02 00:26:03 KST
+- Updated: 2026-07-02 00:28:05 KST
 
 ## Versions
 
