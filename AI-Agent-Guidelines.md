@@ -4,13 +4,14 @@ AI 코딩 에이전트 지침 파일 묶음을 버전별 zip 파일로 관리합
 
 ## Latest
 
-- [ai-agent-guidelines-v2026.08.30.zip](ai-agent-guidelines-v2026.08.30.zip)
-- Updated: 2026-09-02 20:26:37 대한민국 표준시
+- [ai-agent-guidelines-v2026.09.05.zip](ai-agent-guidelines-v2026.09.05.zip)
+- Updated: 2026-09-05 21:29:01 대한민국 표준시
 
 ## Versions
 
 | Version | Date | File |
 | --- | --- | --- |
+| v2026.09.05 | 2026-09-05 | [Download](ai-agent-guidelines-v2026.09.05.zip) |
 | v2026.08.30 | 2026-08-30 | [Download](ai-agent-guidelines-v2026.08.30.zip) |
 | v2026.08.27 | 2026-08-27 | [Download](ai-agent-guidelines-v2026.08.27.zip) |
 | v2026.07.02-r1 | 2026-07-02 | [Download](ai-agent-guidelines-v2026.07.02-r1.zip) |
